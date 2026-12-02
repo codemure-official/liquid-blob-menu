@@ -1,0 +1,73 @@
+{
+  "mobile": {
+    "stats": {
+      "renderer": "WebGL",
+      "fps": 60,
+      "slowFrames": 2,
+      "frames": 425,
+      "progress": 0,
+      "open": false,
+      "dpr": 1.116973367606636
+    },
+    "errors": [],
+    "focusTrap": true,
+    "rapidReversal": true,
+    "resize": true,
+    "preview": true
+  },
+  "desktop": {
+    "stats": {
+      "renderer": "WebGL",
+      "fps": 60,
+      "slowFrames": 1,
+      "frames": 477,
+      "progress": 0,
+      "open": false,
+      "dpr": 0.6211299937499416
+    },
+    "errors": [],
+    "focusTrap": true,
+    "rapidReversal": true,
+    "resize": true,
+    "preview": true
+  },
+  "fallback": {
+    "stats": {
+      "renderer": "Canvas2D",
+      "fps": 60,
+      "slowFrames": 0,
+      "frames": 159,
+      "progress": 0,
+      "open": false,
+      "dpr": 1
+    },
+    "errors": [],
+    "passed": true
+  },
+  "reduced": {
+    "stats": {
+      "renderer": "WebGL",
+      "fps": 60,
+      "slowFrames": 0,
+      "frames": 158,
+      "progress": 0,
+      "open": false,
+      "dpr": 1
+    },
+    "errors": [],
+    "passed": true
+  },
+  "record": {
+    "stats": {
+      "renderer": "WebGL",
+      "fps": 60,
+      "slowFrames": 1,
+      "frames": 193,
+      "progress": 0,
+      "open": false,
+      "dpr": 1
+    },
+    "errors": [],
+    "passed": true
+  }
+}
